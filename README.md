@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="assets/logo.png" alt="ChachaWall Mascots - Chacha & Ducky" width="240" />
-</p>
+<img width="1024" height="1024" alt="Gemini_Generated_Image_84vqx184vqx184vq" src="https://github.com/user-attachments/assets/4cc8d456-9ec8-45c8-93d4-0d77095b455b" />
+
 
 <h1 align="center">ChachaWall</h1>
 
