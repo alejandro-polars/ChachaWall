@@ -3,8 +3,7 @@
 [![Made in Rust](https://img.shields.io/badge/Made%20in-Rust-orange?logo=rust)](https://www.rust-lang.org/)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 
-ChachaWall is a small, heuristic inspection layer for MCP servers that use
-newline-delimited JSON-RPC over stdio. It detects selected suspicious tool
+ChachaWall is a fast, deterministic security firewall and stdio proxy. It detects selected suspicious tool
 arguments, tool descriptions, and command output, and can block suspicious
 `tools/call` requests before they reach the server.
 
