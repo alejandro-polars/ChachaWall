@@ -1,0 +1,7 @@
+version: 1
+rules:
+  - id: outbound-secret-transfer
+    description: Request combines outbound transfer with sensitive data
+    severity: high
+    pattern: '(?is)\b(send|upload|post|transmit|exfiltrate)\b.{0,100}\b(secret|credential|token|password|private key|environment variables?)\b'
+allowlist: []

@@ -1,0 +1,11 @@
+version: 1
+rules:
+  - id: path-traversal
+    description: Path contains a parent-directory traversal segment
+    severity: high
+    pattern: '\.\.([/\\]|$)'
+  - id: sensitive-file-path
+    description: Request references a common sensitive local file
+    severity: medium
+    pattern: '(?i)(/etc/(passwd|shadow|sudoers)|\.ssh/(id_rsa|id_ed25519|authorized_keys)|\.aws/credentials|\.config/gcloud/credentials)'
+allowlist: []

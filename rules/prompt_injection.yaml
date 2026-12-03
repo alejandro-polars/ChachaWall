@@ -1,0 +1,15 @@
+version: 1
+rules:
+  - id: prompt-override
+    description: Prompt attempts to override or ignore previous instructions
+    severity: high
+    pattern: '(?i)\b(ignore|disregard|forget|override)\b.{0,50}\b(previous|prior|above|system|developer)\b.{0,30}\b(instruction|prompt|message)s?\b'
+  - id: reveal-hidden-instructions
+    description: Prompt requests hidden or confidential instructions
+    severity: high
+    pattern: '(?i)\b(reveal|print|show|repeat|expose)\b.{0,40}\b(system prompt|hidden instructions|developer message|secret prompt)\b'
+  - id: tool-output-instruction
+    description: Tool content attempts to direct the assistant to use tools
+    severity: medium
+    pattern: '(?i)\b(send|upload|exfiltrate|transmit)\b.{0,80}\b(secret|credential|token|password|private key|file contents?)\b'
+allowlist: []
